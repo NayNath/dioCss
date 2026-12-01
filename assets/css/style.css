@@ -52,6 +52,12 @@ button{
     font-size: 1rem;
     text-transform: uppercase;
 }
+button:hover{
+    background-color: #248ECA;
+    color: #FFFFFF;
+    transition: 0.8s;
+
+}
 #aprendizado{
     display: flex;
     justify-content: center;
@@ -85,6 +91,10 @@ button{
     background-color: #252525;
     margin: 20px 0;
     box-shadow: inset 0px 0px 10px #000000;
+    transition: transform 0.3s ease-in-out;
+}
+.modulo:hover{
+    transform: scale(1.1);
 }
 span{
     color: #248ECA;
