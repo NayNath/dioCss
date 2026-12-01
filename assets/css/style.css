@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #000000;
+}
+p{
+    color: #FFFFFF;
+    font-size: 1.25rem;
+}
+#banner{
+    background-image: linear-gradient(to bottom,rgba(0,0,0,0.5), #0068a538, rgba(0,0,0,0.5)), url('../img/banner.png');
+    padding: 100px 0;
+    border-bottom: 1px solid #248ECA;
+}
+.banner-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+.banner-content p{
+    width: 30%;
+    margin-bottom: 2rem;
+}
+.logo{
+    background-color: #00000062;
+    border-radius: 100%;
+    padding: 30px;
+    margin-bottom: 1rem;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+h1{
+    color: #248ECA;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+button{
+    background-color: #00000049;
+    color: #248ECA;
+    border: solid 2px;
+    border-image: linear-gradient(to bottom, #69c3f7, #248ECA) 1;
+    padding: 20px 30px;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+#aprendizado{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 6rem 0;
+    text-align: center;
+}
+#aprendizado h2, #desafios-profissionais h2{
+    color: #248ECA;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+#descricao-aprendizado{
+    width: 45%;
+    margin-top: 20px;
+}
+.conteiner-modulos{
+    margin: 20px 0;
+}
+.modulo{
+    border: 1px solid #248ECA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    padding: 15px 50px;
+    border-radius: 50px;
+    background-color: #252525;
+    margin: 20px 0;
+    box-shadow: inset 0px 0px 10px #000000;
+}
+span{
+    color: #248ECA;
+}
+#transforme-mundo{
+    border-top: 1px solid #248ECA;
+}
+#transforme-mundo{
+    background-image: url('../img/woman-code.png');
+    background-size: cover;
+    background-position: center;
+    display: block;
+    padding: 260px 0;
+    background-attachment: fixed;
+    border-bottom: 1px solid #248ECA;
+}
+#transforme-mundo h2{
+    color: #FFFFFF;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    font-size: 3rem;
+    text-shadow: 2px 3px 1px #33A8DB;
+    margin: 0 150px;
+    width: 15%;
+    text-transform:lowercase;
+}
+#desafios-profissionais{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 6rem 0;
+    text-align: center;
+}
+#desafios-profissionais h2{
+    width: 50%;
+}
+#desafios-profissionais p{
+    width: 45%;
+}
+#desafios-profissionais img{
+    margin: 30px 0;
+}
+footer{
+    background: linear-gradient(to bottom, #000000, #248dca49);
+    border-top: 1px solid #248ECA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 55px 0;
+}
+a{
+    color: #248ECA;
+    text-decoration: none;
+}
